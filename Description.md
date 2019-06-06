@@ -10,5 +10,6 @@ https://www.vive.com/fr/
 
 Première partie : motorisation
 
-Deuxième partie : la réalité virtuelle
+Deuxième partie :  la réalité virtuelle 
+
 Pour récupérer la vidéo de la caméra Ricoh Theta V, on connecte la caméra au wifi du routeur. Pour éviter de passer par internet pour afficher la vidéo, on peut créer son propre serveur. Pour cela, on peut utiliser Nginx.
