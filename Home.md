@@ -1,6 +1,6 @@
 Welcome to the TREX_Projet wiki!
 
-![](https://image.noelshack.com/fichiers/2019/25/4/1561017650-20190619-104230.jpg)
+![](https://image.noelshack.com/fichiers/2019/25/4/1561017815-robottrex.png)
 
 L'objectif du projet est de contrôler le Robot tank T'Rex contrôlé par la carte contrôleur T'Rex.
 Le robot dialogue avec une Raspberry Pi 3 en I²C.
