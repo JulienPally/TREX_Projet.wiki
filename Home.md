@@ -9,6 +9,6 @@ Une caméra ricoh Theta V permet de visualiser le déplacement du robot en 360°
 Cette vidéo 360° est envoyée à un serveur de Streaming local. Pour le serveur, nous avons utilisé NGINX. Puis à l'aide du plugin vlc pour Unreal Engine 4 (V 4.20.3), nous récupérons le flux vidéo afin de l'afficher dans le casque virtuel.
 
 
-![](https://image.noelshack.com/fichiers/2019/25/4/1561016909-synopsis.png)
+![](https://image.noelshack.com/fichiers/2019/25/4/1561019772-synopsis.png)
 
 
